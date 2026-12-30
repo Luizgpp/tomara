@@ -1,0 +1,5 @@
+# O app já morou em /app/, e o link do e-mail ainda volta por ali. O que vem
+# depois do "?" vai junto.
+/app / 302
+/app/* / 302
+/capa.png /sobre/capa.png 302

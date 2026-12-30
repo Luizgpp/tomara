@@ -5,5 +5,6 @@
   "compatibility_date": "2026-12-01",
   // Mantém https://tomara.tomara.workers.dev ligado a cada publicação.
   "workers_dev": true,
-  "assets": { "directory": "." }
+  // Só o que está nesta pasta vai ao ar.
+  "assets": { "directory": "./publico" }
 }

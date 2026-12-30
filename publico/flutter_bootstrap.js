@@ -45,8 +45,16 @@ _flutter.buildConfig = {"engineRevision":"9cd60c2018612c4602571f959abc20236181c9
 // tudo o que o mapa precisa possa ser guardado e aberto sem internet.
 _flutter.loader.load({ config: { canvasKitBaseUrl: 'canvaskit/' } });
 
+addEventListener('flutter-first-frame', () => document.getElementById('abrindo')?.remove(), {
+  once: true,
+});
+
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', async () => {
+    // O app já morou em /app/. O que ficou de lá abriria a versão velha.
+    for (const antigo of await navigator.serviceWorker.getRegistrations()) {
+      if (new URL(antigo.scope).pathname === '/app/') await antigo.unregister();
+    }
     await navigator.serviceWorker.register('sem_internet.js');
     const { active } = await navigator.serviceWorker.ready;
     // Na primeira visita os arquivos chegam antes de o service worker existir,
