@@ -1,0 +1,16 @@
+# Criado por publicacao/montar.sh, no repositório do app. Mude lá.
+
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Cross-Origin-Opener-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+# O Flutter desenha com WebAssembly e põe estilos na página. As fotos e a folha
+# para imprimir são blob:. Os emojis vêm do Google Fonts.
+# Fora das buscas enquanto o app está em teste.
+/app/*
+  X-Robots-Tag: noindex
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' blob: https://dmatpewtblswliwzqgkh.supabase.co https://fonts.gstatic.com; frame-src blob:; worker-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
