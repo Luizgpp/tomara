@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  // O nome tem de ser o mesmo do projeto no Cloudflare.
+  "name": "tomara",
+  "compatibility_date": "2026-12-01",
+  // Mantém https://tomara.tomara.workers.dev ligado a cada publicação.
+  "workers_dev": true,
+  "assets": { "directory": "." }
+}
