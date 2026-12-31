@@ -25,7 +25,7 @@ const RESUMOS = {
   "assets/fontes/licencas/Figtree.txt": "sha256-FA03Iz5/POcxN5i++pYAiTvM6vQaVfoPpa1S9/ZXomg=",
   "assets/fontes/licencas/Gabarito.txt": "sha256-IVBsxxBrv9SqHEA3HzP59Clhgqjku0ZljpmvJP60v8o=",
   "assets/fontes/licencas/Lexend.txt": "sha256-XahQWIfQ+n/pY0Rf1YhScH/aNK3+tlryXJnRUrqyhb0=",
-  "assets/fonts/MaterialIcons-Regular.otf": "sha256-EnnCxANt/fpsv5rRH2WfL3BWmr9Al+S1FAZ8XAo+rb4=",
+  "assets/fonts/MaterialIcons-Regular.otf": "sha256-/Zrs6bPdO2nzFFV8qhXhZN6Xzu4etPHa9BkfPdnRbx4=",
   "assets/fonts/fallback/Roboto-Regular.ttf": "sha256-eehRQEZX2sIQaz0irSVtR4JKmldlRY7bcskQKkWBbZU=",
   "assets/packages/material_ui/shaders/ink_sparkle.frag": "sha256-LcpauT1Owp6WP5lvORYyC6YIJelTffsUmmgAjHoWsCY=",
   "assets/shaders/ink_sparkle.frag": "sha256-LcpauT1Owp6WP5lvORYyC6YIJelTffsUmmgAjHoWsCY=",
@@ -40,10 +40,10 @@ const RESUMOS = {
   "icons/Icon-512.png": "sha256-usyyBa5F8LQhvhZXJZtJQ6xAyVCUq4d/O8vhLNVE3L4=",
   "icons/Icon-maskable-192.png": "sha256-0shC4iqfTsnZlrIzc6kFyI2aIDsiDFwVGIWtYh+XS1w=",
   "icons/Icon-maskable-512.png": "sha256-au4Gzcq2sq73Sxc0xHePRCHS2hALD/nlKyG1UkAgKSk=",
-  "main.dart.js": "sha256-JmNZ/0PgasIkShz9HOyMtE8mFLMlMMiZP79l1RQArD4=",
+  "main.dart.js": "sha256-JdtK7g1PTFoXjWDT2ODjolDSIiixdttZiISEysfytXI=",
   "manifest.json": "sha256-xDNKDwFnnhwbNJJj69h+nBgTgVLXvoHZVRowNZfZL/c="
 };
-const ARQUIVOS = 'tomara-6fc34c95a539';
+const ARQUIVOS = 'tomara-91c7a270b4f5';
 
 const raiz = new URL('./', self.location).href;
 
