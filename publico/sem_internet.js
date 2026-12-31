@@ -6,10 +6,10 @@
 // baixa o que mudou e a usa na próxima vez que o app abrir.
 const RESUMOS = {
   "": "sha256-za2n8oCYwkfsmYf+IlA2DCwaGGpXTjFhpetzTaM0e3Y=",
-  "assets/AssetManifest.bin": "sha256-LCc1C7ZGhL5LGnEjgxqen+fch88XGZM7uYG6xYPnXro=",
-  "assets/AssetManifest.bin.json": "sha256-dtIt3lUs1ZwvYErYIZsEhpR9vVsu3GBFgrXV3KKFG40=",
+  "assets/AssetManifest.bin": "sha256-dyNwN64tewupUEPPjZ5504AS+MkYLyjSkxYDib5fP2c=",
+  "assets/AssetManifest.bin.json": "sha256-TPIB4sVjQSedBRb7MEfmiLp/A1+eLxmti7AEyj0K9TI=",
   "assets/FontManifest.json": "sha256-S3/9HfGvjROXbF3wCALgyU3WTZ8MbmH6TybFCur1PpI=",
-  "assets/NOTICES": "sha256-UdD1EIxTqqT9hfvJBW4dn2vrJtYRLuxO2hKrwvEIsXM=",
+  "assets/NOTICES": "sha256-w/OgDxioz7xk1/Vd3JmNXGaOofn7Oy18poNgtonTy+c=",
   "assets/fontes/Antonio.ttf": "sha256-0Fohap/rzc0AW2swBSwSYzvwJppZzjTM/OpehYKF36w=",
   "assets/fontes/BagelFatOne.ttf": "sha256-J1ZENUVsCThIj6ZUzlbkLwCiFFxxNMAqdO0NvE0+404=",
   "assets/fontes/BarlowCondensed-Bold.ttf": "sha256-SeKQ7JMCshrwMLZEkn+6PQyRhpkv4aQtTdRB62+K+PA=",
@@ -25,8 +25,12 @@ const RESUMOS = {
   "assets/fontes/licencas/Figtree.txt": "sha256-FA03Iz5/POcxN5i++pYAiTvM6vQaVfoPpa1S9/ZXomg=",
   "assets/fontes/licencas/Gabarito.txt": "sha256-IVBsxxBrv9SqHEA3HzP59Clhgqjku0ZljpmvJP60v8o=",
   "assets/fontes/licencas/Lexend.txt": "sha256-XahQWIfQ+n/pY0Rf1YhScH/aNK3+tlryXJnRUrqyhb0=",
-  "assets/fonts/MaterialIcons-Regular.otf": "sha256-/Zrs6bPdO2nzFFV8qhXhZN6Xzu4etPHa9BkfPdnRbx4=",
+  "assets/fontes/licencas/municipios-brasileiros.txt": "sha256-yCVKeP4+3LhB4N95vNIX4mJsKhP5N03YpRcp2I3AvIg=",
+  "assets/fonts/MaterialIcons-Regular.otf": "sha256-Se0IKbVNGM26kkBRZ4W+jFtSwrWGX2OSCXpJv0BtVyQ=",
   "assets/fonts/fallback/Roboto-Regular.ttf": "sha256-eehRQEZX2sIQaz0irSVtR4JKmldlRY7bcskQKkWBbZU=",
+  "assets/lugares/brasil.txt": "sha256-0vT2ervqfOm5lr86fWa1QrflmsThIUUA+2tYBF7KuYU=",
+  "assets/lugares/cidades.txt": "sha256-eSs2g1cAQkkGO0aZDMgRrOyxn41DelRFvsOJqm0inmk=",
+  "assets/lugares/mundo.txt": "sha256-n4QntNYLiqg1v/Irnpr5nz4pggHvEG6P9E1f/AmvAqk=",
   "assets/packages/material_ui/shaders/ink_sparkle.frag": "sha256-LcpauT1Owp6WP5lvORYyC6YIJelTffsUmmgAjHoWsCY=",
   "assets/shaders/ink_sparkle.frag": "sha256-LcpauT1Owp6WP5lvORYyC6YIJelTffsUmmgAjHoWsCY=",
   "assets/shaders/stretch_effect.frag": "sha256-q0EvB6W5tQtnqIWyTb4Wkpc4rihjBAfWSQySTK8KMiA=",
@@ -40,10 +44,10 @@ const RESUMOS = {
   "icons/Icon-512.png": "sha256-usyyBa5F8LQhvhZXJZtJQ6xAyVCUq4d/O8vhLNVE3L4=",
   "icons/Icon-maskable-192.png": "sha256-0shC4iqfTsnZlrIzc6kFyI2aIDsiDFwVGIWtYh+XS1w=",
   "icons/Icon-maskable-512.png": "sha256-au4Gzcq2sq73Sxc0xHePRCHS2hALD/nlKyG1UkAgKSk=",
-  "main.dart.js": "sha256-JdtK7g1PTFoXjWDT2ODjolDSIiixdttZiISEysfytXI=",
+  "main.dart.js": "sha256-BgRgg8Vd0CTiTHBYnnF2qM2WqWJ9tjaN2T+Tv9R5BvQ=",
   "manifest.json": "sha256-xDNKDwFnnhwbNJJj69h+nBgTgVLXvoHZVRowNZfZL/c="
 };
-const ARQUIVOS = 'tomara-91c7a270b4f5';
+const ARQUIVOS = 'tomara-5086bde972ed';
 
 const raiz = new URL('./', self.location).href;
 
